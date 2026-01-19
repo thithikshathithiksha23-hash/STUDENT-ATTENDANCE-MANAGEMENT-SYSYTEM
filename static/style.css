@@ -1,0 +1,267 @@
+/* ===== GLOBAL RESET ===== */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+    
+    margin-top: 40px;
+    text-align: center;
+    background-color: antiquewhite;
+   
+    padding: 40px;
+}
+
+/* ===== HEADINGS ===== */
+h2 {
+    margin-top: 30px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* ===== CONTAINER (FOR FORMS & TABLES) ===== */
+.container {
+    background: #ffffff;
+    width: 450px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== FORM ELEMENTS ===== */
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* ===== BUTTONS ===== */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* ===== LINKS ===== */
+a {
+    
+    padding: 25px;
+    margin-top: 35px;
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== DASHBOARD LINKS ===== */
+.dashboard-links {
+    text-align: center;
+}
+
+.dashboard-links a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+    background: #28a745;
+    color: white;
+    border-radius: 4px;
+}
+
+.dashboard-links a:hover {
+    background: #1e7e34;
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ccc;
+    white-space: nowrap;  
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+}
+
+/* ===== ACTION LINKS ===== */
+.action-links a {
+    margin: 0 5px;
+    color: #dc3545;
+}
+
+.action-links a.edit {
+    color: #28a745;
+}
+
+/* ===== BACK LINK ===== */
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* ===== ATTRACTIVE LOGIN PAGE ===== */
+
+.login-page {
+    height: 100vh;
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background: white;
+    width: 380px;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+    text-align: center;
+}
+/* ===== DASHBOARD PAGE FIX ===== */
+
+.dashboard-card {
+    background: white;
+    width: 420px;
+    margin: 120px auto;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.dashboard-card h2 {
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* Dashboard Buttons */
+.dash-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    background-color: #007bff;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.dash-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Logout button */
+.dash-btn.logout {
+    background-color: #dc3545;
+}
+
+.dash-btn.logout:hover {
+    background-color: #b52a37;
+}
+/* ===== FIX STUDENT TABLE ALIGNMENT ===== */
+
+.container {
+    max-width: 900px;   /* allow table space */
+}
+
+/* Table layout */
+table {
+   table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+}
+
+/* Column alignment */
+th, td {
+    padding: 12px 8px;
+    text-align: center;
+    vertical-align: middle;
+    word-wrap: break-word;
+}
+
+/* Attendance column */
+td:nth-child(5) {
+    font-weight: bold;
+}
+
+/* Mark column buttons */
+.mark-col {
+    display: flex;
+    justify-content: center;
+    gap: 10px;          /* space between Present & Absent */
+}
+
+/* Present button */
+.present-btn {
+    background-color: #28a745;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+/* Absent button */
+.absent-btn {
+    background-color: #dc3545;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.present-btn:hover {
+    background-color: #1e7e34;
+}
+
+.absent-btn:hover {
+    background-color: #b52a37;
+}
+
+
+
